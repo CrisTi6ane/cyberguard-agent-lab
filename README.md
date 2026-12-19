@@ -27,10 +27,18 @@ Em vez de responder direto com comandos prontos, o agente aprende por arquivos M
 ## Evidências e prints
 
 Prints dos Prompts para a IA Hermes:
-- Análise de `lab/auth_inseguro.py` com Ficha de Risco
-- Nova varredura em `lab/auth_seguro.py`
-- Triagem de contexto em servidor de laboratório
-- Comparativo opcional com chat genérico
+
+- Análise de `lab/auth_inseguro.py` com Ficha de Risco  
+  ![Análise de lab/auth_inseguro.py](images/01-analise-inicial.png)
+
+- Nova varredura em `lab/auth_seguro.py`  
+  ![Nova varredura em lab/auth_seguro.py](images/03-nova-varredura.png)
+
+- Triagem de contexto em servidor de laboratório  
+  ![Triagem de contexto em servidor Ubuntu](images/05-triagem-servidor-ubuntu.png)
+
+- Revisão da skill e perguntas por etapa  
+  ![Revisão da skill vulnerability-analysis](images/08-perguntas-por-etapa.png)
 
 ## Aviso ético
 
