@@ -26,7 +26,7 @@ Em vez de responder direto com comandos prontos, o agente aprende por arquivos M
 
 ## Evidências e prints
 
-Adicione seus prints em `images/` antes da entrega final:
+Prints dos Prompts para a IA Hermes:
 - Análise de `lab/auth_inseguro.py` com Ficha de Risco
 - Nova varredura em `lab/auth_seguro.py`
 - Triagem de contexto em servidor de laboratório
